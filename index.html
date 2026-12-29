@@ -3,55 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>تعلم الصينية بسهولة</title>
+    <title>تعلم اللغة الصينية: كلمات - المساعدة</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             background: #111;
             color: #ddd;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            line-height: 1.7;
+            padding: 24px;
+            max-width: 720px;
+            margin: 0 auto;
         }
-        .container {
-            text-align: center;
-            padding: 48px 24px;
-            max-width: 480px;
-        }
-        .icon { font-size: 3.5rem; margin-bottom: 16px; }
-        h1 { color: #f90; font-size: 2rem; margin-bottom: 8px; }
-        .tagline { color: #999; font-size: 1rem; margin-bottom: 36px; }
-        .links { display: flex; flex-direction: column; gap: 14px; margin-bottom: 40px; }
-        .links a {
-            display: block;
-            padding: 14px 24px;
+        h1 { color: #f90; font-size: 1.6rem; margin-bottom: 8px; }
+        h2 { color: #f90; font-size: 1.2rem; margin-top: 28px; margin-bottom: 8px; }
+        p { margin-bottom: 14px; color: #ccc; }
+        a { color: #f90; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .subtitle { font-size: 0.9rem; color: #888; margin-bottom: 24px; }
+        details {
             background: #1a1a1a;
             border: 1px solid #333;
             border-radius: 10px;
-            color: #f90;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 1.05rem;
-            transition: background 0.2s;
+            padding: 16px;
+            margin-bottom: 12px;
         }
-        .links a:hover { background: #222; }
-        .contact { color: #888; font-size: 0.85rem; line-height: 1.6; }
-        .contact a { color: #f90; text-decoration: none; }
-        .contact a:hover { text-decoration: underline; }
+        summary {
+            font-weight: bold;
+            color: #f90;
+            cursor: pointer;
+            font-size: 1.05rem;
+        }
+        summary::marker { color: #f90; }
+        details p { margin-top: 10px; margin-bottom: 0; }
+        .contact {
+            margin-top: 36px;
+            padding: 20px;
+            background: #1a1a1a;
+            border-radius: 10px;
+            border: 1px solid #333;
+        }
+        .back { display: inline-block; margin-top: 32px; }
     </style>
 </head>
 <body>
     <div class="container">
-        <div class="icon">&#x26A1;</div>
-        <h1>تعلم الصينية بسهولة</h1>
-        <p class="tagline">رفيقك في تعلم المفردات الصينية</p>
-        <div class="links">
-            <a href="privacy.html">سياسة الخصوصية</a>
-            <a href="support.html">الدعم والأسئلة الشائعة</a>
+        <h1>المساعدة</h1>
+        <p class="subtitle">تعلم اللغة الصينية: كلمات</p>
+
+        <details open><summary>كيف تسير الجولة؟</summary><p>في كل بطاقة الحروف الصينية والبينيين ملوناً حسب النغمة والمعنى بالعربية. إذا كنت تعرف الكلمة فاضغط "أعرفها". وإن لم تعرفها فانتظر قليلاً وستعود إليك. في كل جولة 25 كلمة، ويُحفظ تقدمك بعد كل بطاقة، فتوقف وتابع متى شئت.</p></details>
+
+        <details open><summary>ماذا يحدث إذا توقفت 7 أيام؟</summary><p>بعد 7 أيام دون أي جولة يستريح الخيزران. كلماتك تبقى كلها. اضغط "بدء جديد مجاناً" لتبدأ من جديد دون أي مقابل، وكل جولة تعيد عقدة واحدة.</p></details>
+
+        <details open><summary>ما هو خيار "استعادته كاملاً الآن"؟</summary><p>الشراء داخل التطبيق اختياري، ويعيد الخيزران كاملاً في الحال. لا تحتاج إليه لمتابعة التعلم.</p></details>
+
+        <details open><summary>أين يُحفظ تقدمي؟</summary><p>يُحفظ تقدمك على هذا الجهاز فقط.</p></details>
+
+        <div class="contact">
+            <p>لديك سؤال آخر؟ راسلنا:</p>
+            <p><a href="mailto:chinesewordsapp@outlook.com">chinesewordsapp@outlook.com</a></p>
         </div>
-        <p class="contact">تواصل معنا: <a href="mailto:chinesewordsapp@outlook.com">chinesewordsapp@outlook.com</a></p>
+
+        <p><a href="privacy.html">الخصوصية</a></p>
     </div>
 </body>
 </html>
